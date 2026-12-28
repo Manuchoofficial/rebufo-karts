@@ -1,0 +1,1 @@
+export{D as model}from"./main-CSbeQHVk.js";
