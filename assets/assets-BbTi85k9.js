@@ -1,1 +1,0 @@
-export{A as model}from"./main-Cs4Zc0N_.js";

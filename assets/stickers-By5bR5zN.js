@@ -1,0 +1,1 @@
+export{u as thumb}from"./main-D8uIgmw-.js";
