@@ -1,0 +1,172 @@
+{
+ "fir": {
+  "glb": "fir.glb",
+  "lod1": "fir_lod1.glb",
+  "impostor": "fir_imp.webp",
+  "views": 4,
+  "height": 19.24,
+  "width": 9.906,
+  "tris0": 6492,
+  "tris1": 1258
+ },
+ "snow_fir": {
+  "glb": "snow_fir.glb",
+  "lod1": "snow_fir_lod1.glb",
+  "impostor": "snow_fir_imp.webp",
+  "views": 4,
+  "height": 16.715,
+  "width": 8.227,
+  "tris0": 5894,
+  "tris1": 1172
+ },
+ "pine": {
+  "glb": "pine.glb",
+  "lod1": "pine_lod1.glb",
+  "impostor": "pine_imp.webp",
+  "views": 4,
+  "height": 17.498,
+  "width": 8.869,
+  "tris0": 6520,
+  "tris1": 1770
+ },
+ "oak": {
+  "glb": "oak.glb",
+  "lod1": "oak_lod1.glb",
+  "impostor": "oak_imp.webp",
+  "views": 4,
+  "height": 12.606,
+  "width": 13.476,
+  "tris0": 8600,
+  "tris1": 1770
+ },
+ "birch_autumn": {
+  "glb": "birch_autumn.glb",
+  "lod1": "birch_autumn_lod1.glb",
+  "impostor": "birch_autumn_imp.webp",
+  "views": 4,
+  "height": 14.478,
+  "width": 6.77,
+  "tris0": 5984,
+  "tris1": 1770
+ },
+ "maple_autumn": {
+  "glb": "maple_autumn.glb",
+  "lod1": "maple_autumn_lod1.glb",
+  "impostor": "maple_autumn_imp.webp",
+  "views": 4,
+  "height": 11.469,
+  "width": 10.559,
+  "tris0": 7796,
+  "tris1": 1768
+ },
+ "poplar": {
+  "glb": "poplar.glb",
+  "lod1": "poplar_lod1.glb",
+  "impostor": "poplar_imp.webp",
+  "views": 4,
+  "height": 18.209,
+  "width": 5.021,
+  "tris0": 5494,
+  "tris1": 1180
+ },
+ "cypress": {
+  "glb": "cypress.glb",
+  "lod1": "cypress_lod1.glb",
+  "impostor": "cypress_imp.webp",
+  "views": 4,
+  "height": 13.025,
+  "width": 3.044,
+  "tris0": 3270,
+  "tris1": 720
+ },
+ "palm": {
+  "glb": "palm.glb",
+  "lod1": "palm_lod1.glb",
+  "impostor": "palm_imp.webp",
+  "views": 4,
+  "height": 10.68,
+  "width": 9.433,
+  "tris0": 1496,
+  "tris1": 332
+ },
+ "cherry_blossom": {
+  "glb": "cherry_blossom.glb",
+  "lod1": "cherry_blossom_lod1.glb",
+  "impostor": "cherry_blossom_imp.webp",
+  "views": 4,
+  "height": 8.057,
+  "width": 10.201,
+  "tris0": 7896,
+  "tris1": 1766
+ },
+ "acacia": {
+  "glb": "acacia.glb",
+  "lod1": "acacia_lod1.glb",
+  "impostor": "acacia_imp.webp",
+  "views": 4,
+  "height": 8.158,
+  "width": 12.615,
+  "tris0": 7400,
+  "tris1": 1768
+ },
+ "cactus": {
+  "glb": "cactus.glb",
+  "lod1": "cactus_lod1.glb",
+  "impostor": "cactus_imp.webp",
+  "views": 4,
+  "height": 5.692,
+  "width": 1.722,
+  "tris0": 3020,
+  "tris1": 276
+ },
+ "bush_green": {
+  "glb": "bush_green.glb",
+  "lod1": "bush_green_lod1.glb",
+  "impostor": "bush_green_imp.webp",
+  "views": 4,
+  "height": 2.412,
+  "width": 3.443,
+  "tris0": 1528,
+  "tris1": 524
+ },
+ "bush_dry": {
+  "glb": "bush_dry.glb",
+  "lod1": "bush_dry_lod1.glb",
+  "impostor": "bush_dry_imp.webp",
+  "views": 4,
+  "height": 1.661,
+  "width": 3.235,
+  "tris0": 1416,
+  "tris1": 480
+ },
+ "grass_tuft": {
+  "glb": "grass_tuft.glb",
+  "lod1": "grass_tuft_lod1.glb",
+  "impostor": "grass_tuft_imp.webp",
+  "views": 4,
+  "height": 0.472,
+  "width": 1.019,
+  "tris0": 12,
+  "tris1": 4
+ },
+ "grass_tuft_dry": {
+  "glb": "grass_tuft_dry.glb",
+  "lod1": "grass_tuft_dry_lod1.glb",
+  "impostor": "grass_tuft_dry_imp.webp",
+  "views": 4,
+  "height": 0.472,
+  "width": 1.019,
+  "tris0": 12,
+  "tris1": 4
+ },
+ "flowers_tuft": {
+  "glb": "flowers_tuft.glb",
+  "lod1": "flowers_tuft_lod1.glb",
+  "impostor": "flowers_tuft_imp.webp",
+  "views": 4,
+  "height": 0.515,
+  "width": 1.019,
+  "tris0": 12,
+  "tris1": 4
+ }
+}

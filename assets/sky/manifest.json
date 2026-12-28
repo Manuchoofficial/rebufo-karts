@@ -1,0 +1,263 @@
+{
+ "clear_day": {
+  "bg": "clear_day_bg.webp",
+  "bgLow": "clear_day_bg_low.webp",
+  "env": "clear_day_env.hdr",
+  "sunDir": [
+   0.7214,
+   0.4741,
+   0.5048
+  ],
+  "lightDir": [
+   0.7214,
+   0.4741,
+   0.5048
+  ],
+  "sunElevationDeg": 28.3,
+  "sunColor": [
+   1.0,
+   0.969,
+   0.892
+  ],
+  "sunIntensity": 3.4,
+  "ambientIntensity": 0.85,
+  "fogColor": "#a7bad0",
+  "zenithColor": "#3c5685",
+  "exposure": 1.0,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 118654.0,
+  "source": "rustig_koppie_puresky"
+ },
+ "cloudy_day": {
+  "bg": "cloudy_day_bg.webp",
+  "bgLow": "cloudy_day_bg_low.webp",
+  "env": "cloudy_day_env.hdr",
+  "sunDir": [
+   0.554,
+   0.7422,
+   0.3772
+  ],
+  "lightDir": [
+   0.554,
+   0.7422,
+   0.3772
+  ],
+  "sunElevationDeg": 47.9,
+  "sunColor": [
+   1.0,
+   0.963,
+   0.868
+  ],
+  "sunIntensity": 3.1,
+  "ambientIntensity": 0.9,
+  "fogColor": "#969aa9",
+  "zenithColor": "#939eb8",
+  "exposure": 1.0,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 23517.8,
+  "source": "kloofendal_48d_partly_cloudy_puresky"
+ },
+ "morning_mist": {
+  "bg": "morning_mist_bg.webp",
+  "bgLow": "morning_mist_bg_low.webp",
+  "env": "morning_mist_env.hdr",
+  "sunDir": [
+   0.8629,
+   0.4777,
+   -0.1649
+  ],
+  "lightDir": [
+   0.8629,
+   0.4777,
+   -0.1649
+  ],
+  "sunElevationDeg": 28.5,
+  "sunColor": [
+   1.0,
+   0.968,
+   0.878
+  ],
+  "sunIntensity": 1.3,
+  "ambientIntensity": 1.0,
+  "fogColor": "#9f9d9d",
+  "zenithColor": "#767c89",
+  "exposure": 1.0,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 1699.1,
+  "source": "kloofendal_28d_misty_puresky"
+ },
+ "golden_hour": {
+  "bg": "golden_hour_bg.webp",
+  "bgLow": "golden_hour_bg_low.webp",
+  "env": "golden_hour_env.hdr",
+  "sunDir": [
+   0.6344,
+   0.2221,
+   0.7404
+  ],
+  "lightDir": [
+   0.6344,
+   0.2221,
+   0.7404
+  ],
+  "sunElevationDeg": 12.8,
+  "sunColor": [
+   1.0,
+   0.74,
+   0.45
+  ],
+  "sunIntensity": 2.9,
+  "ambientIntensity": 0.85,
+  "fogColor": "#a9a89e",
+  "zenithColor": "#575158",
+  "exposure": 1.0,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 28622.9,
+  "source": "table_mountain_1_puresky"
+ },
+ "sunset": {
+  "bg": "sunset_bg.webp",
+  "bgLow": "sunset_bg_low.webp",
+  "env": "sunset_env.hdr",
+  "sunDir": [
+   0.7805,
+   0.0436,
+   0.6236
+  ],
+  "lightDir": [
+   0.7717,
+   0.1564,
+   0.6165
+  ],
+  "sunElevationDeg": 2.5,
+  "sunColor": [
+   1.0,
+   0.52,
+   0.24
+  ],
+  "sunIntensity": 2.0,
+  "ambientIntensity": 1.15,
+  "fogColor": "#6d6055",
+  "zenithColor": "#696a89",
+  "exposure": 1.05,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 4.8,
+  "source": "belfast_sunset_puresky"
+ },
+ "overcast": {
+  "bg": "overcast_bg.webp",
+  "bgLow": "overcast_bg_low.webp",
+  "env": "overcast_env.hdr",
+  "sunDir": [
+   0.7785,
+   0.3854,
+   0.4953
+  ],
+  "lightDir": [
+   0.7785,
+   0.3854,
+   0.4953
+  ],
+  "sunElevationDeg": 22.7,
+  "sunColor": [
+   1.0,
+   0.886,
+   0.758
+  ],
+  "sunIntensity": 0.7,
+  "ambientIntensity": 1.0,
+  "fogColor": "#86898f",
+  "zenithColor": "#9ca5b5",
+  "exposure": 1.0,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 2.5,
+  "source": "kloofendal_overcast_puresky"
+ },
+ "storm": {
+  "bg": "storm_bg.webp",
+  "bgLow": "storm_bg_low.webp",
+  "env": "storm_env.hdr",
+  "sunDir": [
+   0.8029,
+   0.5746,
+   -0.1587
+  ],
+  "lightDir": [
+   0.8029,
+   0.5746,
+   -0.1587
+  ],
+  "sunElevationDeg": 35.1,
+  "sunColor": [
+   0.959,
+   0.975,
+   1.0
+  ],
+  "sunIntensity": 0.45,
+  "ambientIntensity": 1.5,
+  "fogColor": "#464748",
+  "zenithColor": "#747880",
+  "exposure": 1.05,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 0.6,
+  "source": "overcast_soil_puresky"
+ },
+ "night": {
+  "bg": "night_bg.webp",
+  "bgLow": "night_bg_low.webp",
+  "env": "night_env.hdr",
+  "sunDir": [
+   0.396,
+   0.8716,
+   0.2888
+  ],
+  "lightDir": [
+   0.396,
+   0.8716,
+   0.2888
+  ],
+  "sunElevationDeg": 60.6,
+  "sunColor": [
+   0.62,
+   0.76,
+   1.0
+  ],
+  "sunIntensity": 0.8,
+  "ambientIntensity": 2.2,
+  "fogColor": "#343941",
+  "zenithColor": "#19283c",
+  "exposure": 1.1,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 5884.1,
+  "source": "qwantani_moon_noon_puresky"
+ },
+ "dusk": {
+  "bg": "dusk_bg.webp",
+  "bgLow": "dusk_bg_low.webp",
+  "env": "dusk_env.hdr",
+  "sunDir": [
+   0.8221,
+   0.0426,
+   0.5678
+  ],
+  "lightDir": [
+   0.8127,
+   0.1564,
+   0.5613
+  ],
+  "sunElevationDeg": 2.4,
+  "sunColor": [
+   1.0,
+   0.66,
+   0.56
+  ],
+  "sunIntensity": 0.5,
+  "ambientIntensity": 1.1,
+  "fogColor": "#6e697e",
+  "zenithColor": "#283c5e",
+  "exposure": 1.05,
+  "envClamp": 10.0,
+  "envPeakBeforeClamp": 2.2,
+  "source": "rosendal_park_sunset_puresky"
+ }
+}
