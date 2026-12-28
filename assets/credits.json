@@ -1,1 +1,1206 @@
-[{"t":{"es":"El juego","en":"The game"},"p":{"es":"REBUFO es un juego libre de karting para el navegador. Hecho con three.js, Vite y ws (licencia MIT). Letras: Saira e Instrument Sans (SIL Open Font License).","en":"REBUFO is a free karting game for the browser. Made with three.js, Vite and ws (MIT licence). Type: Saira and Instrument Sans (SIL Open Font License)."}},{"t":{"es":"Kart y piloto","en":"Kart and driver"},"i":[{"n":"Go-Kart","a":"ROY","u":"https://sketchfab.com/3d-models/go-kart-4462e8d8d0784c1f91f06c18408b1deb","l":"CC BY 4.0, modificado"},{"n":"Racer Girl","a":"Peter_D","u":"https://sketchfab.com/3d-models/racer-girl-c64ba6f76a804c7f99563bfcef225f06","l":"CC BY 4.0, modificado"}]},{"t":{"es":"Trazados","en":"Layouts"},"p":{"es":"Trazados inspirados en circuitos reales, reducidos a escala de kart. Los nombres son inventados y no hay relación con sus dueños.","en":"Layouts inspired by real circuits, reduced to kart scale. The names are invented and there is no link with their owners."},"i":[{"n":"f1-circuits","a":"Tomislav Bacinger","u":"https://github.com/bacinger/f1-circuits","l":"MIT"},{"n":"OpenStreetMap","a":"© OpenStreetMap contributors","u":"https://www.openstreetmap.org/copyright","l":"ODbL"},{"n":"EU-DEM, SRTM","a":"Copernicus, NASA (Open Topo Data)","u":"https://www.opentopodata.org","l":"open data"}]},{"t":{"es":"Sonido y música","en":"Sound and music"},"p":{"es":"Todo son grabaciones reales. Editadas y convertidas en bucles.","en":"Everything is a real recording, edited and looped."},"i":[{"n":"Karting.CCaroya.Mayo2010.2Race.061.1rstJumpStart.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/98210/","l":"CC BY 4.0"},{"n":"motorbike crm 250 cc onboard ride pullaway.wav","a":"martian","u":"https://freesound.org/people/martian/sounds/148868/","l":"CC0 1.0"},{"n":"Karting.CCaroya.Mayo2010.MMM.057.WormingUp.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/98212/","l":"CC BY 4.0"},{"n":"20200726 - Eindhoven kartbaan ZOOMH1 edit.WAV","a":"peter1955","u":"https://freesound.org/people/peter1955/sounds/529071/","l":"CC0 1.0"},{"n":"Karting.OutdoorsFun.mp3","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/106589/","l":"CC BY 4.0"},{"n":"Go kart start.wav","a":"Hanbaal","u":"https://freesound.org/people/Hanbaal/sounds/178666/","l":"CC0 1.0"},{"n":"motorbike crm 250cc kick start rev engine.wav","a":"martian","u":"https://freesound.org/people/martian/sounds/148855/","l":"CC BY 4.0"},{"n":"F1.BR.08.StartPractice.Barrichello.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/101338/","l":"CC BY 4.0"},{"n":"F1.BR.07.InBox.Explota.1B.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/60052/","l":"CC BY 4.0"},{"n":"F1.BR.06.ReconnaissanceLap.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/60081/","l":"CC BY 4.0"},{"n":"F1 BR 07 InBox Gearing.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/44187/","l":"CC BY 4.0"},{"n":"F-1raceCar-IdleAndRaceStartDemo.wav","a":"Ears68","u":"https://freesound.org/people/Ears68/sounds/181187/","l":"CC0 1.0"},{"n":"F1 BR 06 Engine Starts 4.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/44765/","l":"CC BY 4.0"},{"n":"F1 BR 06 Engine Starts 3.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/44764/","l":"CC BY 4.0"},{"n":"MSchFerr.aif","a":"Heigh-hoo","u":"https://freesound.org/people/Heigh-hoo/sounds/14830/","l":"CC0 1.0"},{"n":"KimiMcl.aif","a":"Heigh-hoo","u":"https://freesound.org/people/Heigh-hoo/sounds/14829/","l":"CC0 1.0"},{"n":"F1 Single Car Pass.wav","a":"WebbFilmsUK","u":"https://freesound.org/people/WebbFilmsUK/sounds/200810/","l":"CC BY 4.0"},{"n":"F1.BR.06.WhereAreUGuys.wav","a":"rfhache","u":"https://freesound.org/people/rfhache/sounds/60073/","l":"CC BY 4.0"},{"n":"Chrysler LHS tire squeal 04 (04-25-2009).wav","a":"audible-edge","u":"https://freesound.org/people/audible-edge/sounds/71739/","l":"CC0 1.0"},{"n":"AE0090 Volvo 740 GLE handbrake turn 01.flac","a":"audible-edge","u":"https://freesound.org/people/audible-edge/sounds/76804/","l":"CC0 1.0"},{"n":"Nissan Maxima burnout (04-25-2009).wav","a":"audible-edge","u":"https://freesound.org/people/audible-edge/sounds/71740/","l":"CC0 1.0"},{"n":"inside car 90 km asphalt 190710_0056.wav","a":"klankbeeld","u":"https://freesound.org/people/klankbeeld/sounds/612011/","l":"CC BY 4.0"},{"n":"Cars drive by on wet street.wav","a":"GregorQuendel","u":"https://freesound.org/people/GregorQuendel/sounds/578717/","l":"CC BY 4.0"},{"n":"Foley_Movement_High_Grass_Mono.wav","a":"Nox_Sound","u":"https://freesound.org/people/Nox_Sound/sounds/559082/","l":"CC0 1.0"},{"n":"Honda CRV 2014 Interior Gravel Road 02","a":"loganzsound","u":"https://freesound.org/people/loganzsound/sounds/784174/","l":"CC0 1.0"},{"n":"Tires on Gravel Road 2","a":"OBXJohn","u":"https://freesound.org/people/OBXJohn/sounds/251662/","l":"CC0 1.0"},{"n":"rumble strip exit 41.wav","a":"bsumusictech","u":"https://freesound.org/people/bsumusictech/sounds/62652/","l":"CC0 1.0"},{"n":"Car Crash (with Glass)","a":"magnuswaker","u":"https://freesound.org/people/magnuswaker/sounds/592388/","l":"CC0 1.0"},{"n":"S30-30 Heavy short car crash.wav","a":"craigsmith","u":"https://freesound.org/people/craigsmith/sounds/675259/","l":"CC0 1.0"},{"n":"S37-12 Car crash; no motor sound; metallic.wav","a":"craigsmith","u":"https://freesound.org/people/craigsmith/sounds/675460/","l":"CC0 1.0"},{"n":"Body Hit On Metal Fence 1","a":"Gammelsmurfen778","u":"https://freesound.org/people/Gammelsmurfen778/sounds/474007/","l":"CC0 1.0"},{"n":"impact-01.wav","a":"simonjsounds","u":"https://freesound.org/people/simonjsounds/sounds/260003/","l":"CC0 1.0"},{"n":"impact-04.wav","a":"simonjsounds","u":"https://freesound.org/people/simonjsounds/sounds/260000/","l":"CC0 1.0"},{"n":"Metal Drag Short.mp3","a":"belanhud","u":"https://freesound.org/people/belanhud/sounds/543625/","l":"CC0 1.0"},{"n":"Metal object dragging.wav","a":"HenKonen","u":"https://freesound.org/people/HenKonen/sounds/682142/","l":"CC0 1.0"},{"n":"Wind 2.mp3","a":"FunWithSound","u":"https://freesound.org/people/FunWithSound/sounds/390740/","l":"CC0 1.0"},{"n":"RAIN_Summer Rain.City Yard.Entrance Canopy.Eaves Leaking.Drops On Plants And Asphalt 3_EM","a":"newlocknew","u":"https://freesound.org/people/newlocknew/sounds/826025/","l":"CC0 1.0"},{"n":"181004 Rain, constant heavy wash street bright splatters TORONTO.flac","a":"TRP","u":"https://freesound.org/people/TRP/sounds/572701/","l":"CC0 1.0"},{"n":"Thunder, Very Close, No Rain, C.wav","a":"InspectorJ","u":"https://freesound.org/people/InspectorJ/sounds/321654/","l":"CC BY 4.0"},{"n":"Thunderstorm lightning strike","a":"foad","u":"https://freesound.org/people/foad/sounds/243614/","l":"CC0 1.0"},{"n":"Thunder, Close","a":"Fission9","u":"https://freesound.org/people/Fission9/sounds/505113/","l":"CC0 1.0"},{"n":"Clark's Tower Ambience 1 RX.wav","a":"greysound","u":"https://freesound.org/people/greysound/sounds/547923/","l":"CC0 1.0"},{"n":"Norwegian football match / soccer game ambience XY to ORTF, AB and Binaural","a":"Vogyik","u":"https://freesound.org/people/Vogyik/sounds/868982/","l":"CC0 1.0"},{"n":"Southern Summer Evening Ambience with Crickets 4","a":"RyanKingArt","u":"https://freesound.org/people/RyanKingArt/sounds/746365/","l":"CC0 1.0"},{"n":"Gull waves ship harbour 753 AM 170513 _1141","a":"klankbeeld","u":"https://freesound.org/people/klankbeeld/sounds/799268/","l":"CC BY 4.0"},{"n":"Football Crowd - Goal Cheer - Southampton Vs Hull at Saint Mary's Stadium.wav","a":"Quistard","u":"https://freesound.org/people/Quistard/sounds/237679/","l":"CC BY 3.0"},{"n":"F1 Podium.wav","a":"WebbFilmsUK","u":"https://freesound.org/people/WebbFilmsUK/sounds/200811/","l":"CC BY 4.0"},{"n":"Electronic Timer Beeping 4X","a":"Rudmer_Rotteveel","u":"https://freesound.org/people/Rudmer_Rotteveel/sounds/536420/","l":"CC0 1.0"},{"n":"009-HVACFanSpeedSliderPassSeat.wav","a":"Chippy569","u":"https://freesound.org/people/Chippy569/sounds/156160/","l":"CC0 1.0"},{"n":"002-TurnSignalSwitchClose.wav","a":"Chippy569","u":"https://freesound.org/people/Chippy569/sounds/156142/","l":"CC0 1.0"},{"n":"008-HVACSelectorKnobClose.wav","a":"Chippy569","u":"https://freesound.org/people/Chippy569/sounds/156159/","l":"CC0 1.0"},{"n":"Bicycle_Bell_from_BikeKitchen_Augsburg_07.wav","a":"geraldfiebig","u":"https://freesound.org/people/geraldfiebig/sounds/323127/","l":"CC0 1.0"},{"n":"Whoosh - 60cm ish stick Best-of - Multitake Stereo 2","a":"Sadiquecat","u":"https://freesound.org/people/Sadiquecat/sounds/855839/","l":"CC0 1.0"},{"n":"Bicycle_Bell_from_BikeKitchen_Augsburg_02.wav","a":"geraldfiebig","u":"https://freesound.org/people/geraldfiebig/sounds/323122/","l":"CC0 1.0"},{"n":"1 Inch Impact Gun.wav","a":"dudebrobrodude","u":"https://freesound.org/people/dudebrobrodude/sounds/466716/","l":"CC0 1.0"},{"n":"Air Impact Wrench","a":"sevenbsb","u":"https://freesound.org/people/sevenbsb/sounds/349398/","l":"CC0 1.0"},{"n":"Tire Bead Seater Air Blast","a":"j_soundeffects","u":"https://freesound.org/people/j_soundeffects/sounds/863981/","l":"CC BY 4.0"},{"n":"Afterburner sound.wav","a":"StoneyJ","u":"https://freesound.org/people/StoneyJ/sounds/104883/","l":"CC0 1.0"},{"n":"Mud Splat","a":"Breviceps","u":"https://freesound.org/people/Breviceps/sounds/445109/","l":"CC0 1.0"},{"n":"Slime 2.wav","a":"Archos","u":"https://freesound.org/people/Archos/sounds/433834/","l":"CC0 1.0"},{"n":"Bucket 0130","a":"Dreadwolf910","u":"https://freesound.org/people/Dreadwolf910/sounds/825127/","l":"CC0 1.0"},{"n":"Bucket 0101","a":"Dreadwolf910","u":"https://freesound.org/people/Dreadwolf910/sounds/825098/","l":"CC0 1.0"},{"n":"impact-02.wav","a":"simonjsounds","u":"https://freesound.org/people/simonjsounds/sounds/260002/","l":"CC0 1.0"},{"n":"high-voltage-discharge-1.wav","a":"follytowers","u":"https://freesound.org/people/follytowers/sounds/415960/","l":"CC0 1.0"},{"n":"Bubbles4.wav","a":"kwahmah_02","u":"https://freesound.org/people/kwahmah_02/sounds/261570/","l":"CC BY 3.0"},{"n":"Double Whoosh","a":"qubodup","u":"https://freesound.org/people/qubodup/sounds/60028/","l":"CC0 1.0"},{"n":"The Complex","a":"Kevin MacLeod","u":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300025","l":"CC BY 4.0"},{"n":"Severe Tire Damage","a":"Kevin MacLeod","u":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500018","l":"CC BY 4.0"},{"n":"EDM Detection Mode","a":"Kevin MacLeod","u":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026","l":"CC BY 4.0"},{"n":"Ouroboros","a":"Kevin MacLeod","u":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400007","l":"CC BY 4.0"},{"n":"The Leading Edge (orchestral climax anthem)","a":"SondreDrakensson","u":"https://freesound.org/people/SondreDrakensson/sounds/773418/","l":"CC BY 4.0"}]},{"t":{"es":"Objetos 3D","en":"3D props"},"i":[{"n":"Concrete Barrier 04","a":"Rocz3D","u":"https://sketchfab.com/3d-models/concrete-barrier-04-e36894d941ae49f2a553d0a5959f743b","l":"CC-BY-4.0"},{"n":"Barrier","a":"Maxim Mavrichev","u":"https://sketchfab.com/3d-models/barrier-44ca683ca25d46bb8a17584d1528101a","l":"CC-BY-4.0"},{"n":"Traffic Cone","a":"Jamie McFarlane","u":"https://sketchfab.com/3d-models/traffic-cone-66b282e65d3b4da8a883ae8579bfb33c","l":"CC-BY-4.0"},{"n":"Fence Barricade 02","a":"Rocz3D","u":"https://sketchfab.com/3d-models/fence-barricade-02-bf67351d084d4ff2aa8171826bfd94c3","l":"CC-BY-4.0"},{"n":"Street lamp (low poly)","a":"pinokio21","u":"https://sketchfab.com/3d-models/street-lamp-low-poly-17e2bc2ec7de42d08d98e3a6c886a8b2","l":"CC-BY-4.0"},{"n":"Shipping container","a":"Evan","u":"https://sketchfab.com/3d-models/shipping-container-5c26a86ff20c4df689b5fbd760337845","l":"CC-BY-4.0"},{"n":"Alpine Chalet house","a":"Gerhald","u":"https://sketchfab.com/3d-models/alpine-chalet-house-2ac40506a2d74e60be6e9df6657a6367","l":"CC-BY-4.0"},{"n":"Sailboat","a":"Sergei","u":"https://sketchfab.com/3d-models/sailboat-76d0b1e24be14d2f9a524bfce3001aeb","l":"CC-BY-4.0"},{"n":"Yacht","a":"Sergei","u":"https://sketchfab.com/3d-models/yacht-0dd451f295d049cea20c17d3ffa87ee3","l":"CC-BY-4.0"},{"n":"Lighthouse","a":"snrnsrk5","u":"https://sketchfab.com/3d-models/lighthouse-df1a56627fe44374b05ba93aff814672","l":"CC-BY-4.0"},{"n":"Milano '95 - Low poly model","a":"Daniel Zhabotinsky","u":"https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166","l":"CC-BY-4.0"},{"n":"Fairheaven SW '84 - Low poly model","a":"Daniel Zhabotinsky","u":"https://sketchfab.com/3d-models/fairheaven-sw-84-low-poly-model-aa0becb6e854422596cac6b21bf79787","l":"CC-BY-4.0"},{"n":"Shvan '92 Ambulance - Low Poly model","a":"Daniel Zhabotinsky","u":"https://sketchfab.com/3d-models/shvan-92-ambulance-low-poly-model-2856dd3c61f940909dced9a5c0379484","l":"CC-BY-4.0"},{"n":"LCT 3000 '95 - Low poly model","a":"Daniel Zhabotinsky","u":"https://sketchfab.com/3d-models/lct-3000-95-low-poly-model-663a0953c038434a918cb85725c88ffa","l":"CC-BY-4.0"},{"n":"FREE GMC Motorhome reimagined low poly","a":"Lionsharp Studios","u":"https://sketchfab.com/3d-models/free-gmc-motorhome-reimagined-low-poly-6hiH0iyDqXqtdD9wbqSbyLLhKmz","l":"CC-BY-4.0"},{"n":"AS350 B2","a":"Artyotrix","u":"https://sketchfab.com/3d-models/as350-b2-76cf31c232bf4514ab1794d28a2b0ee1","l":"CC-BY-4.0"},{"n":"Hi rise apartment building","a":"aitortilla01","u":"https://sketchfab.com/3d-models/hi-rise-apartment-building-f8c0a550cd1e441f85b46caeba6632f3","l":"CC-BY-4.0"},{"n":"Northwestern Mutual Tower","a":"hamma085","u":"https://sketchfab.com/3d-models/northwestern-mutual-tower-0faf24ec0595483f891776c192bdb619","l":"CC-BY-4.0"},{"n":"Building - beveled corners - shiny","a":"MozillaHubs","u":"https://sketchfab.com/3d-models/building-beveled-corners-shiny-c966bde825cd4254841a0e8b9252eee8","l":"CC-BY-4.0"},{"n":"US Bank Tower","a":"Mitya Petrov","u":"https://sketchfab.com/3d-models/us-bank-tower-82227908aa5c446395c4b9847284da4a","l":"CC-BY-4.0"},{"n":"386 Wabasha Street North","a":"hamma085","u":"https://sketchfab.com/3d-models/386-wabasha-street-north-44123441abb349ba9c1fb6cbdfc52f52","l":"CC-BY-4.0"},{"n":"9 storey residential building (updated)","a":"bean(alwayshasbean)","u":"https://sketchfab.com/3d-models/9-storey-residential-building-updated-4407c6bd0d944a9c8ad0b9c08e65a1da","l":"CC-BY-4.0"},{"n":"LOW POLY - ASIAN TOWER BLOCK","a":"Colin.Greenall","u":"https://sketchfab.com/3d-models/low-poly-asian-tower-block-694adf5094fa41f99a245ed822293f47","l":"CC-BY-4.0"},{"n":"Bordeaux Flat 2 corner [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/bordeaux-flat-2-corner-france-d390f8d7c3064060b03a753ec02c1da1","l":"CC-BY-4.0"},{"n":"Bourges Corner Shop 1 [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/bourges-corner-shop-1-france-63b23c3e5cd2461f8e3426b35fec72d9","l":"CC-BY-4.0"},{"n":"Troyes Shop 1 [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/troyes-shop-1-france-3bdd2f7155594c869c06bcac68d53369","l":"CC-BY-4.0"},{"n":"Dijon Shop 2 [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/dijon-shop-2-france-ae5cf8480ecb4592ab876f56f48b9f70","l":"CC-BY-4.0"},{"n":"Tramain House 1 [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/tramain-house-1-france-ba987b3d4a1e4b96822048f5cc32c4ec","l":"CC-BY-4.0"},{"n":"Angers Shop 1 [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/angers-shop-1-france-ec891e10fe26403aa072173bb89861bb","l":"CC-BY-4.0"},{"n":"Troyes Shop 8 [France]","a":"Lost Gecko","u":"https://sketchfab.com/3d-models/troyes-shop-8-france-cf3825e1799e4b22af58f4938879d588","l":"CC-BY-4.0"},{"n":"Windmill","a":"Yury Misiyuk","u":"https://sketchfab.com/3d-models/windmill-0730705327e045bd8cb98a888bd0f954","l":"CC-BY-4.0"},{"n":"Wind Turbine","a":"Shivansh Singh","u":"https://sketchfab.com/3d-models/wind-turbine-285032402a8543ae8bf3e3c4d8c9f98a","l":"CC-BY-4.0"},{"n":"Circus Hot Air Balloon","a":"Jeffrey","u":"https://sketchfab.com/3d-models/circus-hot-air-balloon-4a8dc4ec9dfe45f692c48d67798b77cc","l":"CC-BY-4.0"},{"n":"Japanese Torii Gate","a":"Sahir Virmani","u":"https://sketchfab.com/3d-models/japanese-torii-gate-2027a248de1b4b70985ff97e708fb50d","l":"CC-BY-4.0"},{"n":"Japanese Lowpoly temple","a":"carolinefangel","u":"https://sketchfab.com/3d-models/japanese-lowpoly-temple-cc26af7781344e908d356030e84e4121","l":"CC-BY-4.0"},{"n":"Desert Cliff 6","a":"WireframeArt","u":"https://sketchfab.com/3d-models/desert-cliff-6-ed2e9c7e976e4768868481e4a5c63f6f","l":"CC-BY-4.0"},{"n":"Desert Mesa","a":"xdlolexe","u":"https://sketchfab.com/3d-models/desert-mesa-99f864962332443ba9d204dd61459bee","l":"CC-BY-4.0"},{"n":"Desert High Cliff","a":"BiscuitEater","u":"https://sketchfab.com/3d-models/desert-high-cliff-f50a8315c11c488c8ccaddee814501b0","l":"CC-BY-4.0"},{"n":"Ferris Wheel","a":"SkyeSladeUT","u":"https://sketchfab.com/3d-models/ferris-wheel-22d13b14e0a4455db9e4fb37cda960cc","l":"CC-BY-4.0"},{"n":"Modern Fire Extinguisher","a":"louis-muir","u":"https://sketchfab.com/3d-models/modern-fire-extinguisher-d5aa2d0ead914e8794a7d46acc12d2d9","l":"CC-BY-4.0"},{"n":"Tire Rack","a":"3ddominator","u":"https://sketchfab.com/3d-models/tire-rack-3e4fdc69fe5f428082242a32a343c28a","l":"CC-BY-4.0"},{"n":"Tool Chest","a":"Fredrik Johansen","u":"https://sketchfab.com/3d-models/tool-chest-7bdb028ee24e473c9c44f0aefdf1641e","l":"CC-BY-4.0"},{"n":"Trolley Jack Lo Poly","a":"almartin","u":"https://sketchfab.com/3d-models/trolley-jack-lo-poly-c4ea505c9a6942bd9bd192602d18ce81","l":"CC-BY-4.0"},{"n":"Male civilian v1","a":"Michael Constantine","u":"https://sketchfab.com/3d-models/male-civilian-v1-866f91409a67408d848bca50d92f420c","l":"CC-BY-4.0"},{"n":"Female civilian v1","a":"Michael Constantine","u":"https://sketchfab.com/3d-models/female-civilian-v1-53e877e1b0f0446bbbf82809b185a215","l":"CC-BY-4.0"},{"n":"Male civilian v2","a":"Michael Constantine","u":"https://sketchfab.com/3d-models/male-civilian-v2-793953c6738e409995dc9d204ab14159","l":"CC-BY-4.0"},{"n":"Female civilian v4","a":"Michael Constantine","u":"https://sketchfab.com/3d-models/female-civilian-v4-c9d2cc4b52be4319a564228cfd0f4fb4","l":"CC-BY-4.0"},{"n":"Male civilian v5","a":"Michael Constantine","u":"https://sketchfab.com/3d-models/male-civilian-v5-156163af17be49dbbc097bcda66bf9fb","l":"CC-BY-4.0"},{"n":"Female civilian v3","a":"Michael Constantine","u":"https://sketchfab.com/3d-models/female-civilian-v3-c007851176f745fd88cb9f0fcfe1c9fa","l":"CC-BY-4.0"},{"n":"Namaqualand Boulder 03","a":"Jenelle van Heerden, Dario Barresi (Poly Haven)","u":"https://polyhaven.com/a/namaqualand_boulder_03","l":"CC0-1.0"},{"n":"Namaqualand Boulder 05","a":"Jenelle van Heerden, Dario Barresi (Poly Haven)","u":"https://polyhaven.com/a/namaqualand_boulder_05","l":"CC0-1.0"},{"n":"Namaqualand Boulder 06","a":"Greg Zaal, Jenelle van Heerden (Poly Haven)","u":"https://polyhaven.com/a/namaqualand_boulder_06","l":"CC0-1.0"},{"n":"Rock 07","a":"Jenelle van Heerden (Poly Haven)","u":"https://polyhaven.com/a/rock_07","l":"CC0-1.0"},{"n":"Rock 09","a":"Jenelle van Heerden (Poly Haven)","u":"https://polyhaven.com/a/rock_09","l":"CC0-1.0"},{"n":"Metal Toolbox","a":"Mateusz Sadek (Poly Haven)","u":"https://polyhaven.com/a/metal_toolbox","l":"CC0-1.0"},{"n":"Tool Cart","a":"Savva Zakharov (Poly Haven)","u":"https://polyhaven.com/a/tool_cart","l":"CC0-1.0"},{"n":"Portable Generator","a":"James Ray Cock (Poly Haven)","u":"https://polyhaven.com/a/portable_generator","l":"CC0-1.0"},{"n":"Old Tyre","a":"MP (Poly Haven)","u":"https://polyhaven.com/a/old_tyre","l":"CC0-1.0"},{"n":"REBUFO circuit structures (grandstands, pits, tower, gantry, bridge, crane, tyre stacks, c","a":"REBUFO project","u":"","l":"Original work of this project"},{"n":"Concrete Wall 008 (texture)","a":"Dario Barresi, Charlotte Baglioni (Poly Haven)","u":"https://polyhaven.com/a/concrete_wall_008","l":"CC0-1.0"},{"n":"Box Profile Metal Sheet (texture)","a":"Amal Kumar (Poly Haven)","u":"https://polyhaven.com/a/box_profile_metal_sheet","l":"CC0-1.0"},{"n":"Painted Metal Shutter (texture)","a":"Dario Barresi, Rico Cilliers, Charlotte Baglioni (Poly Haven)","u":"https://polyhaven.com/a/painted_metal_shutter","l":"CC0-1.0"},{"n":"Castle Wall Variation (texture)","a":"Rob Tuytel (Poly Haven)","u":"https://polyhaven.com/a/castle_wall_varriation","l":"CC0-1.0"},{"n":"Objaverse 1.0 (dataset used to obtain the Sketchfab models above)","a":"Allen Institute for AI","u":"https://huggingface.co/datasets/allenai/objaverse","l":"ODC-By-1.0"}]},{"t":{"es":"Suelos, cielos y vegetación","en":"Ground, skies and vegetation"},"i":[{"n":"Asphalt Pit Lane","a":"Dimitrios Savva (Poly Haven)","u":"https://polyhaven.com/a/asphalt_pit_lane","l":"CC0-1.0"},{"n":"Asphalt031","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Asphalt031","l":"CC0-1.0"},{"n":"Asphalt026A","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Asphalt026A","l":"CC0-1.0"},{"n":"Asphalt023S","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Asphalt023S","l":"CC0-1.0"},{"n":"Concrete042A","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Concrete042A","l":"CC0-1.0"},{"n":"Gravel Floor 02","a":"Jenelle van Heerden, Dimitrios Savva (Poly Haven)","u":"https://polyhaven.com/a/gravel_floor_02","l":"CC0-1.0"},{"n":"Ground080","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Ground080","l":"CC0-1.0"},{"n":"Red Laterite Soil Stones","a":"Amal Kumar (Poly Haven)","u":"https://polyhaven.com/a/red_laterite_soil_stones","l":"CC0-1.0"},{"n":"Grass005","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Grass005","l":"CC0-1.0"},{"n":"Withered Grass","a":"Charlotte Baglioni (Poly Haven)","u":"https://polyhaven.com/a/withered_grass","l":"CC0-1.0"},{"n":"Leaves Forest Ground","a":"Dario Barresi, Dimitrios Savva (Poly Haven)","u":"https://polyhaven.com/a/leaves_forest_ground","l":"CC0-1.0"},{"n":"Ground103","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Ground103","l":"CC0-1.0"},{"n":"Snow010A","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Snow010A","l":"CC0-1.0"},{"n":"Snow 02","a":"Rob Tuytel (Poly Haven)","u":"https://polyhaven.com/a/snow_02","l":"CC0-1.0"},{"n":"Rock023","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Rock023","l":"CC0-1.0"},{"n":"Concrete Pavement","a":"Charlotte Baglioni (Poly Haven)","u":"https://polyhaven.com/a/concrete_pavement","l":"CC0-1.0"},{"n":"Rustig Koppie (Pure Sky)","a":"Greg Zaal, Jarod Guest (Poly Haven)","u":"https://polyhaven.com/a/rustig_koppie_puresky","l":"CC0-1.0"},{"n":"Kloofendal 48d Partly Cloudy (Pure Sky)","a":"Greg Zaal, Jarod Guest (Poly Haven)","u":"https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky","l":"CC0-1.0"},{"n":"Kloofendal 28d Misty (Pure Sky)","a":"Greg Zaal, Jenelle van Heerden (Poly Haven)","u":"https://polyhaven.com/a/kloofendal_28d_misty_puresky","l":"CC0-1.0"},{"n":"Table Mountain 1 (Pure Sky)","a":"Greg Zaal, Jarod Guest (Poly Haven)","u":"https://polyhaven.com/a/table_mountain_1_puresky","l":"CC0-1.0"},{"n":"Belfast Sunset (Pure Sky)","a":"Greg Zaal, Dimitrios Savva, Jarod Guest (Poly Haven)","u":"https://polyhaven.com/a/belfast_sunset_puresky","l":"CC0-1.0"},{"n":"Kloofendal Overcast (Pure Sky)","a":"Greg Zaal (Poly Haven)","u":"https://polyhaven.com/a/kloofendal_overcast_puresky","l":"CC0-1.0"},{"n":"Overcast Soil (Pure Sky)","a":"Jarod Guest, Sergej Majboroda (Poly Haven)","u":"https://polyhaven.com/a/overcast_soil_puresky","l":"CC0-1.0"},{"n":"Qwantani Moon Noon (Pure Sky)","a":"Greg Zaal, Jarod Guest (Poly Haven)","u":"https://polyhaven.com/a/qwantani_moon_noon_puresky","l":"CC0-1.0"},{"n":"Rosendal Park Sunset (Pure Sky)","a":"Dimitrios Savva, Jarod Guest (Poly Haven)","u":"https://polyhaven.com/a/rosendal_park_sunset_puresky","l":"CC0-1.0"},{"n":"LeafSet016","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet016","l":"CC0-1.0"},{"n":"LeafSet006","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet006","l":"CC0-1.0"},{"n":"LeafSet007","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet007","l":"CC0-1.0"},{"n":"LeafSet027","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet027","l":"CC0-1.0"},{"n":"LeafSet028","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet028","l":"CC0-1.0"},{"n":"LeafSet004","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet004","l":"CC0-1.0"},{"n":"LeafSet023","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet023","l":"CC0-1.0"},{"n":"LeafSet019","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet019","l":"CC0-1.0"},{"n":"LeafSet014","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet014","l":"CC0-1.0"},{"n":"LeafSet024","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet024","l":"CC0-1.0"},{"n":"LeafSet013","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=LeafSet013","l":"CC0-1.0"},{"n":"Foliage008","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Foliage008","l":"CC0-1.0"},{"n":"Foliage001","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Foliage001","l":"CC0-1.0"},{"n":"Foliage006","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Foliage006","l":"CC0-1.0"},{"n":"FlowerSet001","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=FlowerSet001","l":"CC0-1.0"},{"n":"Bark001","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Bark001","l":"CC0-1.0"},{"n":"Bark003","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Bark003","l":"CC0-1.0"},{"n":"Bark004","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Bark004","l":"CC0-1.0"},{"n":"Bark007","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Bark007","l":"CC0-1.0"},{"n":"Bark012","a":"Lennart Demes (ambientCG)","u":"https://ambientcg.com/view?id=Bark012","l":"CC0-1.0"},{"n":"Pine Bark","a":"Dimitrios Savva (Poly Haven)","u":"https://polyhaven.com/a/pine_bark","l":"CC0-1.0"},{"n":"Palm Tree Bark","a":"Dimitrios Savva, Rico Cilliers (Poly Haven)","u":"https://polyhaven.com/a/palm_tree_bark","l":"CC0-1.0"},{"n":"Sakura Bark","a":"Charlotte Baglioni (Poly Haven)","u":"https://polyhaven.com/a/sakura_bark","l":"CC0-1.0"},{"n":"ez-tree 1.1.0 (pine/ash leaf sprays, birch bark texture)","a":"Daniel Greenheck","u":"https://github.com/dgreenheck/ez-tree","l":"MIT"},{"n":"Tree, cactus, bush and tuft geometry, cherry flower sprite, cactus skin, impostors","a":"REBUFO project (procedurally generated)","u":"","l":"Project original work"}]}]
+[
+ {
+  "t": {
+   "es": "El juego",
+   "en": "The game"
+  },
+  "p": {
+   "es": "REBUFO es un juego libre de karting para el navegador. Hecho con three.js, Vite y ws (licencia MIT). Letras: Saira e Instrument Sans (SIL Open Font License).",
+   "en": "REBUFO is a free karting game for the browser. Made with three.js, Vite and ws (MIT licence). Type: Saira and Instrument Sans (SIL Open Font License)."
+  }
+ },
+ {
+  "t": {
+   "es": "Kart y piloto",
+   "en": "Kart and driver"
+  },
+  "i": [
+   {
+    "n": "Go-Kart",
+    "a": "ROY",
+    "u": "https://sketchfab.com/3d-models/go-kart-4462e8d8d0784c1f91f06c18408b1deb",
+    "l": "CC BY 4.0, modificado"
+   },
+   {
+    "n": "Racer Girl",
+    "a": "Peter_D",
+    "u": "https://sketchfab.com/3d-models/racer-girl-c64ba6f76a804c7f99563bfcef225f06",
+    "l": "CC BY 4.0, modificado"
+   }
+  ]
+ },
+ {
+  "t": {
+   "es": "Trazados",
+   "en": "Layouts"
+  },
+  "p": {
+   "es": "Trazados inspirados en circuitos reales, reducidos a escala de kart. Los nombres son inventados y no hay relación con sus dueños.",
+   "en": "Layouts inspired by real circuits, reduced to kart scale. The names are invented and there is no link with their owners."
+  },
+  "i": [
+   {
+    "n": "f1-circuits",
+    "a": "Tomislav Bacinger",
+    "u": "https://github.com/bacinger/f1-circuits",
+    "l": "MIT"
+   },
+   {
+    "n": "OpenStreetMap",
+    "a": "© OpenStreetMap contributors",
+    "u": "https://www.openstreetmap.org/copyright",
+    "l": "ODbL"
+   },
+   {
+    "n": "EU-DEM, SRTM",
+    "a": "Copernicus, NASA (Open Topo Data)",
+    "u": "https://www.opentopodata.org",
+    "l": "open data"
+   }
+  ]
+ },
+ {
+  "t": {
+   "es": "Sonido y música",
+   "en": "Sound and music"
+  },
+  "p": {
+   "es": "Todo son grabaciones reales. Editadas y convertidas en bucles.",
+   "en": "Everything is a real recording, edited and looped."
+  },
+  "i": [
+   {
+    "n": "Karting.CCaroya.Mayo2010.2Race.061.1rstJumpStart.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/98210/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "motorbike crm 250 cc onboard ride pullaway.wav",
+    "a": "martian",
+    "u": "https://freesound.org/people/martian/sounds/148868/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Karting.CCaroya.Mayo2010.MMM.057.WormingUp.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/98212/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "20200726 - Eindhoven kartbaan ZOOMH1 edit.WAV",
+    "a": "peter1955",
+    "u": "https://freesound.org/people/peter1955/sounds/529071/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Karting.OutdoorsFun.mp3",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/106589/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Go kart start.wav",
+    "a": "Hanbaal",
+    "u": "https://freesound.org/people/Hanbaal/sounds/178666/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "motorbike crm 250cc kick start rev engine.wav",
+    "a": "martian",
+    "u": "https://freesound.org/people/martian/sounds/148855/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F1.BR.08.StartPractice.Barrichello.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/101338/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F1.BR.07.InBox.Explota.1B.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/60052/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F1.BR.06.ReconnaissanceLap.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/60081/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F1 BR 07 InBox Gearing.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/44187/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F-1raceCar-IdleAndRaceStartDemo.wav",
+    "a": "Ears68",
+    "u": "https://freesound.org/people/Ears68/sounds/181187/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "F1 BR 06 Engine Starts 4.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/44765/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F1 BR 06 Engine Starts 3.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/44764/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "MSchFerr.aif",
+    "a": "Heigh-hoo",
+    "u": "https://freesound.org/people/Heigh-hoo/sounds/14830/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "KimiMcl.aif",
+    "a": "Heigh-hoo",
+    "u": "https://freesound.org/people/Heigh-hoo/sounds/14829/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "F1 Single Car Pass.wav",
+    "a": "WebbFilmsUK",
+    "u": "https://freesound.org/people/WebbFilmsUK/sounds/200810/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "F1.BR.06.WhereAreUGuys.wav",
+    "a": "rfhache",
+    "u": "https://freesound.org/people/rfhache/sounds/60073/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Chrysler LHS tire squeal 04 (04-25-2009).wav",
+    "a": "audible-edge",
+    "u": "https://freesound.org/people/audible-edge/sounds/71739/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "AE0090 Volvo 740 GLE handbrake turn 01.flac",
+    "a": "audible-edge",
+    "u": "https://freesound.org/people/audible-edge/sounds/76804/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Nissan Maxima burnout (04-25-2009).wav",
+    "a": "audible-edge",
+    "u": "https://freesound.org/people/audible-edge/sounds/71740/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "inside car 90 km asphalt 190710_0056.wav",
+    "a": "klankbeeld",
+    "u": "https://freesound.org/people/klankbeeld/sounds/612011/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Cars drive by on wet street.wav",
+    "a": "GregorQuendel",
+    "u": "https://freesound.org/people/GregorQuendel/sounds/578717/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Foley_Movement_High_Grass_Mono.wav",
+    "a": "Nox_Sound",
+    "u": "https://freesound.org/people/Nox_Sound/sounds/559082/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Honda CRV 2014 Interior Gravel Road 02",
+    "a": "loganzsound",
+    "u": "https://freesound.org/people/loganzsound/sounds/784174/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Tires on Gravel Road 2",
+    "a": "OBXJohn",
+    "u": "https://freesound.org/people/OBXJohn/sounds/251662/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "rumble strip exit 41.wav",
+    "a": "bsumusictech",
+    "u": "https://freesound.org/people/bsumusictech/sounds/62652/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Car Crash (with Glass)",
+    "a": "magnuswaker",
+    "u": "https://freesound.org/people/magnuswaker/sounds/592388/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "S30-30 Heavy short car crash.wav",
+    "a": "craigsmith",
+    "u": "https://freesound.org/people/craigsmith/sounds/675259/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "S37-12 Car crash; no motor sound; metallic.wav",
+    "a": "craigsmith",
+    "u": "https://freesound.org/people/craigsmith/sounds/675460/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Body Hit On Metal Fence 1",
+    "a": "Gammelsmurfen778",
+    "u": "https://freesound.org/people/Gammelsmurfen778/sounds/474007/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "impact-01.wav",
+    "a": "simonjsounds",
+    "u": "https://freesound.org/people/simonjsounds/sounds/260003/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "impact-04.wav",
+    "a": "simonjsounds",
+    "u": "https://freesound.org/people/simonjsounds/sounds/260000/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Metal Drag Short.mp3",
+    "a": "belanhud",
+    "u": "https://freesound.org/people/belanhud/sounds/543625/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Metal object dragging.wav",
+    "a": "HenKonen",
+    "u": "https://freesound.org/people/HenKonen/sounds/682142/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Wind 2.mp3",
+    "a": "FunWithSound",
+    "u": "https://freesound.org/people/FunWithSound/sounds/390740/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "RAIN_Summer Rain.City Yard.Entrance Canopy.Eaves Leaking.Drops On Plants And Asphalt 3_EM",
+    "a": "newlocknew",
+    "u": "https://freesound.org/people/newlocknew/sounds/826025/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "181004 Rain, constant heavy wash street bright splatters TORONTO.flac",
+    "a": "TRP",
+    "u": "https://freesound.org/people/TRP/sounds/572701/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Thunder, Very Close, No Rain, C.wav",
+    "a": "InspectorJ",
+    "u": "https://freesound.org/people/InspectorJ/sounds/321654/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Thunderstorm lightning strike",
+    "a": "foad",
+    "u": "https://freesound.org/people/foad/sounds/243614/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Thunder, Close",
+    "a": "Fission9",
+    "u": "https://freesound.org/people/Fission9/sounds/505113/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Clark's Tower Ambience 1 RX.wav",
+    "a": "greysound",
+    "u": "https://freesound.org/people/greysound/sounds/547923/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Norwegian football match / soccer game ambience XY to ORTF, AB and Binaural",
+    "a": "Vogyik",
+    "u": "https://freesound.org/people/Vogyik/sounds/868982/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Southern Summer Evening Ambience with Crickets 4",
+    "a": "RyanKingArt",
+    "u": "https://freesound.org/people/RyanKingArt/sounds/746365/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Gull waves ship harbour 753 AM 170513 _1141",
+    "a": "klankbeeld",
+    "u": "https://freesound.org/people/klankbeeld/sounds/799268/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Football Crowd - Goal Cheer - Southampton Vs Hull at Saint Mary's Stadium.wav",
+    "a": "Quistard",
+    "u": "https://freesound.org/people/Quistard/sounds/237679/",
+    "l": "CC BY 3.0"
+   },
+   {
+    "n": "F1 Podium.wav",
+    "a": "WebbFilmsUK",
+    "u": "https://freesound.org/people/WebbFilmsUK/sounds/200811/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Electronic Timer Beeping 4X",
+    "a": "Rudmer_Rotteveel",
+    "u": "https://freesound.org/people/Rudmer_Rotteveel/sounds/536420/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "009-HVACFanSpeedSliderPassSeat.wav",
+    "a": "Chippy569",
+    "u": "https://freesound.org/people/Chippy569/sounds/156160/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "002-TurnSignalSwitchClose.wav",
+    "a": "Chippy569",
+    "u": "https://freesound.org/people/Chippy569/sounds/156142/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "008-HVACSelectorKnobClose.wav",
+    "a": "Chippy569",
+    "u": "https://freesound.org/people/Chippy569/sounds/156159/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Bicycle_Bell_from_BikeKitchen_Augsburg_07.wav",
+    "a": "geraldfiebig",
+    "u": "https://freesound.org/people/geraldfiebig/sounds/323127/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Whoosh - 60cm ish stick Best-of - Multitake Stereo 2",
+    "a": "Sadiquecat",
+    "u": "https://freesound.org/people/Sadiquecat/sounds/855839/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Bicycle_Bell_from_BikeKitchen_Augsburg_02.wav",
+    "a": "geraldfiebig",
+    "u": "https://freesound.org/people/geraldfiebig/sounds/323122/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "1 Inch Impact Gun.wav",
+    "a": "dudebrobrodude",
+    "u": "https://freesound.org/people/dudebrobrodude/sounds/466716/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Air Impact Wrench",
+    "a": "sevenbsb",
+    "u": "https://freesound.org/people/sevenbsb/sounds/349398/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Tire Bead Seater Air Blast",
+    "a": "j_soundeffects",
+    "u": "https://freesound.org/people/j_soundeffects/sounds/863981/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Afterburner sound.wav",
+    "a": "StoneyJ",
+    "u": "https://freesound.org/people/StoneyJ/sounds/104883/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Mud Splat",
+    "a": "Breviceps",
+    "u": "https://freesound.org/people/Breviceps/sounds/445109/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Slime 2.wav",
+    "a": "Archos",
+    "u": "https://freesound.org/people/Archos/sounds/433834/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Bucket 0130",
+    "a": "Dreadwolf910",
+    "u": "https://freesound.org/people/Dreadwolf910/sounds/825127/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Bucket 0101",
+    "a": "Dreadwolf910",
+    "u": "https://freesound.org/people/Dreadwolf910/sounds/825098/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "impact-02.wav",
+    "a": "simonjsounds",
+    "u": "https://freesound.org/people/simonjsounds/sounds/260002/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "high-voltage-discharge-1.wav",
+    "a": "follytowers",
+    "u": "https://freesound.org/people/follytowers/sounds/415960/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "Bubbles4.wav",
+    "a": "kwahmah_02",
+    "u": "https://freesound.org/people/kwahmah_02/sounds/261570/",
+    "l": "CC BY 3.0"
+   },
+   {
+    "n": "Double Whoosh",
+    "a": "qubodup",
+    "u": "https://freesound.org/people/qubodup/sounds/60028/",
+    "l": "CC0 1.0"
+   },
+   {
+    "n": "The Complex",
+    "a": "Kevin MacLeod",
+    "u": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300025",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Severe Tire Damage",
+    "a": "Kevin MacLeod",
+    "u": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500018",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "EDM Detection Mode",
+    "a": "Kevin MacLeod",
+    "u": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Ouroboros",
+    "a": "Kevin MacLeod",
+    "u": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400007",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "The Leading Edge (orchestral climax anthem)",
+    "a": "SondreDrakensson",
+    "u": "https://freesound.org/people/SondreDrakensson/sounds/773418/",
+    "l": "CC BY 4.0"
+   },
+   {
+    "n": "Electric Go-Karts-indoor",
+    "a": "JohnsonBrandEditing",
+    "u": "https://freesound.org/people/JohnsonBrandEditing/sounds/173931/",
+    "l": "CC0 1.0, modificado"
+   }
+  ]
+ },
+ {
+  "t": {
+   "es": "Objetos 3D",
+   "en": "3D props"
+  },
+  "i": [
+   {
+    "n": "Concrete Barrier 04",
+    "a": "Rocz3D",
+    "u": "https://sketchfab.com/3d-models/concrete-barrier-04-e36894d941ae49f2a553d0a5959f743b",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Barrier",
+    "a": "Maxim Mavrichev",
+    "u": "https://sketchfab.com/3d-models/barrier-44ca683ca25d46bb8a17584d1528101a",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Traffic Cone",
+    "a": "Jamie McFarlane",
+    "u": "https://sketchfab.com/3d-models/traffic-cone-66b282e65d3b4da8a883ae8579bfb33c",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Fence Barricade 02",
+    "a": "Rocz3D",
+    "u": "https://sketchfab.com/3d-models/fence-barricade-02-bf67351d084d4ff2aa8171826bfd94c3",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Street lamp (low poly)",
+    "a": "pinokio21",
+    "u": "https://sketchfab.com/3d-models/street-lamp-low-poly-17e2bc2ec7de42d08d98e3a6c886a8b2",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Shipping container",
+    "a": "Evan",
+    "u": "https://sketchfab.com/3d-models/shipping-container-5c26a86ff20c4df689b5fbd760337845",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Alpine Chalet house",
+    "a": "Gerhald",
+    "u": "https://sketchfab.com/3d-models/alpine-chalet-house-2ac40506a2d74e60be6e9df6657a6367",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Sailboat",
+    "a": "Sergei",
+    "u": "https://sketchfab.com/3d-models/sailboat-76d0b1e24be14d2f9a524bfce3001aeb",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Yacht",
+    "a": "Sergei",
+    "u": "https://sketchfab.com/3d-models/yacht-0dd451f295d049cea20c17d3ffa87ee3",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Lighthouse",
+    "a": "snrnsrk5",
+    "u": "https://sketchfab.com/3d-models/lighthouse-df1a56627fe44374b05ba93aff814672",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Milano '95 - Low poly model",
+    "a": "Daniel Zhabotinsky",
+    "u": "https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Fairheaven SW '84 - Low poly model",
+    "a": "Daniel Zhabotinsky",
+    "u": "https://sketchfab.com/3d-models/fairheaven-sw-84-low-poly-model-aa0becb6e854422596cac6b21bf79787",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Shvan '92 Ambulance - Low Poly model",
+    "a": "Daniel Zhabotinsky",
+    "u": "https://sketchfab.com/3d-models/shvan-92-ambulance-low-poly-model-2856dd3c61f940909dced9a5c0379484",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "LCT 3000 '95 - Low poly model",
+    "a": "Daniel Zhabotinsky",
+    "u": "https://sketchfab.com/3d-models/lct-3000-95-low-poly-model-663a0953c038434a918cb85725c88ffa",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "FREE GMC Motorhome reimagined low poly",
+    "a": "Lionsharp Studios",
+    "u": "https://sketchfab.com/3d-models/free-gmc-motorhome-reimagined-low-poly-6hiH0iyDqXqtdD9wbqSbyLLhKmz",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "AS350 B2",
+    "a": "Artyotrix",
+    "u": "https://sketchfab.com/3d-models/as350-b2-76cf31c232bf4514ab1794d28a2b0ee1",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Hi rise apartment building",
+    "a": "aitortilla01",
+    "u": "https://sketchfab.com/3d-models/hi-rise-apartment-building-f8c0a550cd1e441f85b46caeba6632f3",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Northwestern Mutual Tower",
+    "a": "hamma085",
+    "u": "https://sketchfab.com/3d-models/northwestern-mutual-tower-0faf24ec0595483f891776c192bdb619",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Building - beveled corners - shiny",
+    "a": "MozillaHubs",
+    "u": "https://sketchfab.com/3d-models/building-beveled-corners-shiny-c966bde825cd4254841a0e8b9252eee8",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "US Bank Tower",
+    "a": "Mitya Petrov",
+    "u": "https://sketchfab.com/3d-models/us-bank-tower-82227908aa5c446395c4b9847284da4a",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "386 Wabasha Street North",
+    "a": "hamma085",
+    "u": "https://sketchfab.com/3d-models/386-wabasha-street-north-44123441abb349ba9c1fb6cbdfc52f52",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "9 storey residential building (updated)",
+    "a": "bean(alwayshasbean)",
+    "u": "https://sketchfab.com/3d-models/9-storey-residential-building-updated-4407c6bd0d944a9c8ad0b9c08e65a1da",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "LOW POLY - ASIAN TOWER BLOCK",
+    "a": "Colin.Greenall",
+    "u": "https://sketchfab.com/3d-models/low-poly-asian-tower-block-694adf5094fa41f99a245ed822293f47",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Bordeaux Flat 2 corner [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/bordeaux-flat-2-corner-france-d390f8d7c3064060b03a753ec02c1da1",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Bourges Corner Shop 1 [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/bourges-corner-shop-1-france-63b23c3e5cd2461f8e3426b35fec72d9",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Troyes Shop 1 [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/troyes-shop-1-france-3bdd2f7155594c869c06bcac68d53369",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Dijon Shop 2 [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/dijon-shop-2-france-ae5cf8480ecb4592ab876f56f48b9f70",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Tramain House 1 [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/tramain-house-1-france-ba987b3d4a1e4b96822048f5cc32c4ec",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Angers Shop 1 [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/angers-shop-1-france-ec891e10fe26403aa072173bb89861bb",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Troyes Shop 8 [France]",
+    "a": "Lost Gecko",
+    "u": "https://sketchfab.com/3d-models/troyes-shop-8-france-cf3825e1799e4b22af58f4938879d588",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Windmill",
+    "a": "Yury Misiyuk",
+    "u": "https://sketchfab.com/3d-models/windmill-0730705327e045bd8cb98a888bd0f954",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Wind Turbine",
+    "a": "Shivansh Singh",
+    "u": "https://sketchfab.com/3d-models/wind-turbine-285032402a8543ae8bf3e3c4d8c9f98a",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Circus Hot Air Balloon",
+    "a": "Jeffrey",
+    "u": "https://sketchfab.com/3d-models/circus-hot-air-balloon-4a8dc4ec9dfe45f692c48d67798b77cc",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Japanese Torii Gate",
+    "a": "Sahir Virmani",
+    "u": "https://sketchfab.com/3d-models/japanese-torii-gate-2027a248de1b4b70985ff97e708fb50d",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Japanese Lowpoly temple",
+    "a": "carolinefangel",
+    "u": "https://sketchfab.com/3d-models/japanese-lowpoly-temple-cc26af7781344e908d356030e84e4121",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Desert Cliff 6",
+    "a": "WireframeArt",
+    "u": "https://sketchfab.com/3d-models/desert-cliff-6-ed2e9c7e976e4768868481e4a5c63f6f",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Desert Mesa",
+    "a": "xdlolexe",
+    "u": "https://sketchfab.com/3d-models/desert-mesa-99f864962332443ba9d204dd61459bee",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Desert High Cliff",
+    "a": "BiscuitEater",
+    "u": "https://sketchfab.com/3d-models/desert-high-cliff-f50a8315c11c488c8ccaddee814501b0",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Ferris Wheel",
+    "a": "SkyeSladeUT",
+    "u": "https://sketchfab.com/3d-models/ferris-wheel-22d13b14e0a4455db9e4fb37cda960cc",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Modern Fire Extinguisher",
+    "a": "louis-muir",
+    "u": "https://sketchfab.com/3d-models/modern-fire-extinguisher-d5aa2d0ead914e8794a7d46acc12d2d9",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Tire Rack",
+    "a": "3ddominator",
+    "u": "https://sketchfab.com/3d-models/tire-rack-3e4fdc69fe5f428082242a32a343c28a",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Tool Chest",
+    "a": "Fredrik Johansen",
+    "u": "https://sketchfab.com/3d-models/tool-chest-7bdb028ee24e473c9c44f0aefdf1641e",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Trolley Jack Lo Poly",
+    "a": "almartin",
+    "u": "https://sketchfab.com/3d-models/trolley-jack-lo-poly-c4ea505c9a6942bd9bd192602d18ce81",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Male civilian v1",
+    "a": "Michael Constantine",
+    "u": "https://sketchfab.com/3d-models/male-civilian-v1-866f91409a67408d848bca50d92f420c",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Female civilian v1",
+    "a": "Michael Constantine",
+    "u": "https://sketchfab.com/3d-models/female-civilian-v1-53e877e1b0f0446bbbf82809b185a215",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Male civilian v2",
+    "a": "Michael Constantine",
+    "u": "https://sketchfab.com/3d-models/male-civilian-v2-793953c6738e409995dc9d204ab14159",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Female civilian v4",
+    "a": "Michael Constantine",
+    "u": "https://sketchfab.com/3d-models/female-civilian-v4-c9d2cc4b52be4319a564228cfd0f4fb4",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Male civilian v5",
+    "a": "Michael Constantine",
+    "u": "https://sketchfab.com/3d-models/male-civilian-v5-156163af17be49dbbc097bcda66bf9fb",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Female civilian v3",
+    "a": "Michael Constantine",
+    "u": "https://sketchfab.com/3d-models/female-civilian-v3-c007851176f745fd88cb9f0fcfe1c9fa",
+    "l": "CC-BY-4.0"
+   },
+   {
+    "n": "Namaqualand Boulder 03",
+    "a": "Jenelle van Heerden, Dario Barresi (Poly Haven)",
+    "u": "https://polyhaven.com/a/namaqualand_boulder_03",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Namaqualand Boulder 05",
+    "a": "Jenelle van Heerden, Dario Barresi (Poly Haven)",
+    "u": "https://polyhaven.com/a/namaqualand_boulder_05",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Namaqualand Boulder 06",
+    "a": "Greg Zaal, Jenelle van Heerden (Poly Haven)",
+    "u": "https://polyhaven.com/a/namaqualand_boulder_06",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Rock 07",
+    "a": "Jenelle van Heerden (Poly Haven)",
+    "u": "https://polyhaven.com/a/rock_07",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Rock 09",
+    "a": "Jenelle van Heerden (Poly Haven)",
+    "u": "https://polyhaven.com/a/rock_09",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Metal Toolbox",
+    "a": "Mateusz Sadek (Poly Haven)",
+    "u": "https://polyhaven.com/a/metal_toolbox",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Tool Cart",
+    "a": "Savva Zakharov (Poly Haven)",
+    "u": "https://polyhaven.com/a/tool_cart",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Portable Generator",
+    "a": "James Ray Cock (Poly Haven)",
+    "u": "https://polyhaven.com/a/portable_generator",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Old Tyre",
+    "a": "MP (Poly Haven)",
+    "u": "https://polyhaven.com/a/old_tyre",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "REBUFO circuit structures (grandstands, pits, tower, gantry, bridge, crane, tyre stacks, c",
+    "a": "REBUFO project",
+    "u": "",
+    "l": "Original work of this project"
+   },
+   {
+    "n": "Concrete Wall 008 (texture)",
+    "a": "Dario Barresi, Charlotte Baglioni (Poly Haven)",
+    "u": "https://polyhaven.com/a/concrete_wall_008",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Box Profile Metal Sheet (texture)",
+    "a": "Amal Kumar (Poly Haven)",
+    "u": "https://polyhaven.com/a/box_profile_metal_sheet",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Painted Metal Shutter (texture)",
+    "a": "Dario Barresi, Rico Cilliers, Charlotte Baglioni (Poly Haven)",
+    "u": "https://polyhaven.com/a/painted_metal_shutter",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Castle Wall Variation (texture)",
+    "a": "Rob Tuytel (Poly Haven)",
+    "u": "https://polyhaven.com/a/castle_wall_varriation",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Objaverse 1.0 (dataset used to obtain the Sketchfab models above)",
+    "a": "Allen Institute for AI",
+    "u": "https://huggingface.co/datasets/allenai/objaverse",
+    "l": "ODC-By-1.0"
+   }
+  ]
+ },
+ {
+  "t": {
+   "es": "Suelos, cielos y vegetación",
+   "en": "Ground, skies and vegetation"
+  },
+  "i": [
+   {
+    "n": "Asphalt Pit Lane",
+    "a": "Dimitrios Savva (Poly Haven)",
+    "u": "https://polyhaven.com/a/asphalt_pit_lane",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Asphalt031",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Asphalt031",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Asphalt026A",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Asphalt026A",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Asphalt023S",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Asphalt023S",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Concrete042A",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Concrete042A",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Gravel Floor 02",
+    "a": "Jenelle van Heerden, Dimitrios Savva (Poly Haven)",
+    "u": "https://polyhaven.com/a/gravel_floor_02",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Ground080",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Ground080",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Red Laterite Soil Stones",
+    "a": "Amal Kumar (Poly Haven)",
+    "u": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Grass005",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Grass005",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Withered Grass",
+    "a": "Charlotte Baglioni (Poly Haven)",
+    "u": "https://polyhaven.com/a/withered_grass",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Leaves Forest Ground",
+    "a": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+    "u": "https://polyhaven.com/a/leaves_forest_ground",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Ground103",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Ground103",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Snow010A",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Snow010A",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Snow 02",
+    "a": "Rob Tuytel (Poly Haven)",
+    "u": "https://polyhaven.com/a/snow_02",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Rock023",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Rock023",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Concrete Pavement",
+    "a": "Charlotte Baglioni (Poly Haven)",
+    "u": "https://polyhaven.com/a/concrete_pavement",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Rustig Koppie (Pure Sky)",
+    "a": "Greg Zaal, Jarod Guest (Poly Haven)",
+    "u": "https://polyhaven.com/a/rustig_koppie_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+    "a": "Greg Zaal, Jarod Guest (Poly Haven)",
+    "u": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Kloofendal 28d Misty (Pure Sky)",
+    "a": "Greg Zaal, Jenelle van Heerden (Poly Haven)",
+    "u": "https://polyhaven.com/a/kloofendal_28d_misty_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Table Mountain 1 (Pure Sky)",
+    "a": "Greg Zaal, Jarod Guest (Poly Haven)",
+    "u": "https://polyhaven.com/a/table_mountain_1_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Belfast Sunset (Pure Sky)",
+    "a": "Greg Zaal, Dimitrios Savva, Jarod Guest (Poly Haven)",
+    "u": "https://polyhaven.com/a/belfast_sunset_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Kloofendal Overcast (Pure Sky)",
+    "a": "Greg Zaal (Poly Haven)",
+    "u": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Overcast Soil (Pure Sky)",
+    "a": "Jarod Guest, Sergej Majboroda (Poly Haven)",
+    "u": "https://polyhaven.com/a/overcast_soil_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Qwantani Moon Noon (Pure Sky)",
+    "a": "Greg Zaal, Jarod Guest (Poly Haven)",
+    "u": "https://polyhaven.com/a/qwantani_moon_noon_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Rosendal Park Sunset (Pure Sky)",
+    "a": "Dimitrios Savva, Jarod Guest (Poly Haven)",
+    "u": "https://polyhaven.com/a/rosendal_park_sunset_puresky",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet016",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet016",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet006",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet006",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet007",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet007",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet027",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet027",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet028",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet028",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet004",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet004",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet023",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet023",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet019",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet019",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet014",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet014",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet024",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet024",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "LeafSet013",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=LeafSet013",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Foliage008",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Foliage008",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Foliage001",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Foliage001",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Foliage006",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Foliage006",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "FlowerSet001",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=FlowerSet001",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Bark001",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Bark001",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Bark003",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Bark003",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Bark004",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Bark004",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Bark007",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Bark007",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Bark012",
+    "a": "Lennart Demes (ambientCG)",
+    "u": "https://ambientcg.com/view?id=Bark012",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Pine Bark",
+    "a": "Dimitrios Savva (Poly Haven)",
+    "u": "https://polyhaven.com/a/pine_bark",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Palm Tree Bark",
+    "a": "Dimitrios Savva, Rico Cilliers (Poly Haven)",
+    "u": "https://polyhaven.com/a/palm_tree_bark",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "Sakura Bark",
+    "a": "Charlotte Baglioni (Poly Haven)",
+    "u": "https://polyhaven.com/a/sakura_bark",
+    "l": "CC0-1.0"
+   },
+   {
+    "n": "ez-tree 1.1.0 (pine/ash leaf sprays, birch bark texture)",
+    "a": "Daniel Greenheck",
+    "u": "https://github.com/dgreenheck/ez-tree",
+    "l": "MIT"
+   },
+   {
+    "n": "Tree, cactus, bush and tuft geometry, cherry flower sprite, cactus skin, impostors",
+    "a": "REBUFO project (procedurally generated)",
+    "u": "",
+    "l": "Project original work"
+   }
+  ]
+ }
+]

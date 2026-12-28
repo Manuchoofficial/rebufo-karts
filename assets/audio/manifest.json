@@ -591,6 +591,41 @@
      "gain": 1.12
     }
    ]
+  },
+  "karte": {
+   "note": "electric motor whine; freq = strongest partial",
+   "f0": 150,
+   "f1": 980,
+   "soft": 1,
+   "layers": [
+    {
+     "id": "low",
+     "file": "karte_low.mp3",
+     "freq": 365.4,
+     "loopStart": 0.2,
+     "loopEnd": 1.156553,
+     "load": "on",
+     "gain": 0.8
+    },
+    {
+     "id": "mid",
+     "file": "karte_mid.mp3",
+     "freq": 401.7,
+     "loopStart": 0.2,
+     "loopEnd": 3.303265,
+     "load": "on",
+     "gain": 0.95
+    },
+    {
+     "id": "high",
+     "file": "karte_high.mp3",
+     "freq": 517.7,
+     "loopStart": 0.2,
+     "loopEnd": 1.637188,
+     "load": "on",
+     "gain": 0.85
+    }
+   ]
   }
  }
 }
