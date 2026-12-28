@@ -308,6 +308,218 @@
    "file": "kart4_start.mp3",
    "loop": false,
    "gain": 0.85
+  },
+  "breath": {
+   "file": "breath.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 13.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "rain_helmet": {
+   "file": "rain_helmet.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 11.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "brake_hot": {
+   "file": "brake_hot.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 4.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "chain": {
+   "file": "chain.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 5.200023,
+   "gain": 1,
+   "lazy": true
+  },
+  "rattle": {
+   "file": "rattle.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 7.199977,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_drums": {
+   "file": "amb_drums.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 24.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_tokyo": {
+   "file": "amb_tokyo.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 24.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_cowbells": {
+   "file": "amb_cowbells.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 22.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_gulls": {
+   "file": "amb_gulls.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 24.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_jungle": {
+   "file": "amb_jungle.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 24.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_cicadas": {
+   "file": "amb_cicadas.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 18.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_coaster": {
+   "file": "amb_coaster.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 24.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_desert": {
+   "file": "amb_desert.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 17.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_crickets": {
+   "file": "amb_crickets.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 18.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_workshop": {
+   "file": "amb_workshop.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 26.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "amb_vuvu": {
+   "file": "amb_vuvu.mp3",
+   "loop": true,
+   "loopStart": 0.2,
+   "loopEnd": 24.2,
+   "gain": 1,
+   "lazy": true
+  },
+  "horn_car": {
+   "file": "horn_car.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_clown": {
+   "file": "horn_clown.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_bike": {
+   "file": "horn_bike.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_train": {
+   "file": "horn_train.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_air": {
+   "file": "horn_air.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_vuvu": {
+   "file": "horn_vuvu.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_tour": {
+   "file": "horn_tour.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "horn_toy": {
+   "file": "horn_toy.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "hey_1": {
+   "file": "hey_1.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "hey_2": {
+   "file": "hey_2.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "hey_3": {
+   "file": "hey_3.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "gasp": {
+   "file": "gasp.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "ratchet": {
+   "file": "ratchet.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
+  },
+  "impact": {
+   "file": "impact.mp3",
+   "loop": false,
+   "gain": 0.8,
+   "lazy": true
   }
  },
  "music": {
@@ -353,6 +565,48 @@
    "title": "The Leading Edge (orchestral climax anthem)",
    "author": "SondreDrakensson",
    "gain": 0.6
+  },
+  "music_latin_1": {
+   "file": "music_latin_1.mp3",
+   "loop": true,
+   "title": "Notanico Merengue",
+   "author": "Kevin MacLeod",
+   "gain": 0.5
+  },
+  "music_latin_2": {
+   "file": "music_latin_2.mp3",
+   "loop": true,
+   "title": "Latin Industries",
+   "author": "Kevin MacLeod",
+   "gain": 0.5
+  },
+  "music_rock_1": {
+   "file": "music_rock_1.mp3",
+   "loop": true,
+   "title": "Surf Shimmy",
+   "author": "Kevin MacLeod",
+   "gain": 0.5
+  },
+  "music_rock_2": {
+   "file": "music_rock_2.mp3",
+   "loop": true,
+   "title": "Rocket Power",
+   "author": "Kevin MacLeod",
+   "gain": 0.5
+  },
+  "music_funk_1": {
+   "file": "music_funk_1.mp3",
+   "loop": true,
+   "title": "Funkorama",
+   "author": "Kevin MacLeod",
+   "gain": 0.5
+  },
+  "music_funk_2": {
+   "file": "music_funk_2.mp3",
+   "loop": true,
+   "title": "Hot Pursuit",
+   "author": "Kevin MacLeod",
+   "gain": 0.5
   }
  },
  "engines": {
