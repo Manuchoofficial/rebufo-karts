@@ -1,1 +1,0 @@
-export{B as model}from"./main-DLyzw6zr.js";

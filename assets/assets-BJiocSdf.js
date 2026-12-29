@@ -1,0 +1,1 @@
+export{B as model}from"./main-B8I-NkgT.js";
