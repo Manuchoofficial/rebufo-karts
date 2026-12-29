@@ -1,0 +1,1 @@
+export{T as thumb}from"./main-CggruA7-.js";

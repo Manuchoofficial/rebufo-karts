@@ -1,0 +1,1 @@
+export{n as desk}from"./main-CggruA7-.js";
