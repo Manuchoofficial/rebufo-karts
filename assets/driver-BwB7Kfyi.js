@@ -1,1 +1,0 @@
-export{a as loginPage}from"./main-BZlUbwtD.js";
