@@ -1,0 +1,1 @@
+export{n as desk}from"./main-BsCpqIE3.js";
