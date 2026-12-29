@@ -1,0 +1,1 @@
+export{y as thumb}from"./main-BArGRB4u.js";

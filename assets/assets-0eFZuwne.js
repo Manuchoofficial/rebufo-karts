@@ -1,0 +1,1 @@
+export{z as model}from"./main-BArGRB4u.js";
