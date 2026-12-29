@@ -1,0 +1,1 @@
+export{b as thumb}from"./main-DLyzw6zr.js";
