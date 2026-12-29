@@ -1,1 +1,0 @@
-export{y as thumb}from"./main-BGIzit_a.js";
