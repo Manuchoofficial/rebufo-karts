@@ -1,0 +1,1 @@
+export{K as model}from"./main-DvDR2H0t.js";

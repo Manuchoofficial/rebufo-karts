@@ -1,0 +1,1 @@
+export{n as desk}from"./main-DvDR2H0t.js";

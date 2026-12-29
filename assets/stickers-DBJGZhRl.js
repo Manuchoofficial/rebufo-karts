@@ -1,1 +1,0 @@
-export{T as thumb}from"./main-CalGb9zM.js";
