@@ -1,1 +1,0 @@
-export{y as thumb}from"./main-vR3PljF5.js";
