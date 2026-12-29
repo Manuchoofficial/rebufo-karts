@@ -1,1 +1,0 @@
-export{B as model}from"./main-C9CGqxqQ.js";

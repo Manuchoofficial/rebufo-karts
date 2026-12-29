@@ -1,1 +1,0 @@
-export{b as thumb}from"./main-C9CGqxqQ.js";
