@@ -1,0 +1,1 @@
+export{u as thumb}from"./main-DLsb7Q27.js";
