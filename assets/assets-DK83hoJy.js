@@ -1,1 +1,0 @@
-export{A as model}from"./main-CKIHPptu.js";
