@@ -1,0 +1,1 @@
+export{K as model}from"./main-BX0f7wXL.js";

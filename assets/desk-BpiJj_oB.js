@@ -1,0 +1,1 @@
+export{n as desk}from"./main-BX0f7wXL.js";

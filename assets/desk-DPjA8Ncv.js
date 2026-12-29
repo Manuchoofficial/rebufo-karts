@@ -1,1 +1,0 @@
-export{n as desk}from"./main-DTaPBYKI.js";
