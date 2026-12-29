@@ -1,0 +1,1 @@
+export{y as thumb}from"./main-BPHZoAb5.js";
