@@ -1,0 +1,1 @@
+export{G as model}from"./main-BIVaJdMc.js";
