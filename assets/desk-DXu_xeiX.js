@@ -1,0 +1,1 @@
+export{n as desk}from"./main-DEx-9PZd.js";

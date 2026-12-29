@@ -1,0 +1,1 @@
+export{T as thumb}from"./main-DEx-9PZd.js";

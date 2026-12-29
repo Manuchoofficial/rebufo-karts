@@ -1,1 +1,0 @@
-export{T as thumb}from"./main-DvDR2H0t.js";
