@@ -1,1 +1,0 @@
-export{K as model}from"./main-CggruA7-.js";
