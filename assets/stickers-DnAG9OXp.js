@@ -1,1 +1,0 @@
-export{b as thumb}from"./main-DpvMEIm0.js";

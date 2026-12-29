@@ -1,1 +1,0 @@
-export{B as model}from"./main-DpvMEIm0.js";
