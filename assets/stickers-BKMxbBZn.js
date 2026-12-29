@@ -1,1 +1,0 @@
-export{u as thumb}from"./main-DOtctHeJ.js";
