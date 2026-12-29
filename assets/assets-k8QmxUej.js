@@ -1,0 +1,1 @@
+export{G as model}from"./main-CaaO9r8h.js";

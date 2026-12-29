@@ -1,1 +1,0 @@
-export{T as thumb}from"./main-DGOUNis2.js";

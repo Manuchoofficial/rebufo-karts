@@ -1,1 +1,0 @@
-export{G as model}from"./main-DGOUNis2.js";

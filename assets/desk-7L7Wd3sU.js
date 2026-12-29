@@ -1,1 +1,0 @@
-export{n as desk}from"./main-DGOUNis2.js";
