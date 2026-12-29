@@ -1,1 +1,0 @@
-export{G as model}from"./main-BsCpqIE3.js";

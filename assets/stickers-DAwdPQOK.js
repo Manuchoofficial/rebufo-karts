@@ -1,1 +1,0 @@
-export{T as thumb}from"./main-BsCpqIE3.js";

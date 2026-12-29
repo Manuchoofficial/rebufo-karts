@@ -2,7 +2,7 @@
 // Every file is stored under its own fingerprint (files.json), so an old piece is never mixed with a new version.
 const C = 'rebufo-1', LIST = new URL('files.json', self.registration.scope).href, HOME = self.registration.scope; let map = null, ready = null, next = null, listed = null // map: the version kept here. next: the one just announced
 const put = (c, k, r) => c.put(k, r).catch(() => 0) // a full disk must not break the game
-const CODE = /\.(js|css|woff2|webmanifest)$/, own = f => CODE.test(f) && !/portada/.test(f)
+const CODE = /\.(js|css|woff2|webmanifest)$/, own = f => CODE.test(f) && !/portada/.test(f) || /^assets\/(tracks|kart)\/(layouts|short|par|kart|driver)[\w]*\.(json|glb|webp)$/.test(f) /* the program, and what no race can do without */
 /** looks for a new version. The old one is only thrown away when every piece of the new program is already here, so a cut half way never leaves a blank page */
 async function refresh() {
   let told; listed = new Promise(r => { told = r }); const c = await caches.open(C); if (!map) map = await (await c.match(LIST))?.json() ?? null
@@ -12,7 +12,7 @@ async function refresh() {
     await c.put(HOME, page); await c.put(LIST, new Response(txt, { headers: { 'content-type': 'application/json' } })); map = m; await clean(c)
   } catch { } finally { told() }
 }
-async function clean(c) { const good = new Set(Object.entries(map.files).map(([f, [h]]) => key(f, h))); good.add(LIST); good.add(HOME); for (const q of await c.keys()) if (!good.has(q.url)) await c.delete(q) }
+async function clean(c) { const good = new Set(Object.entries(map.files).map(([f, [h]]) => key(f, h))); good.add(LIST); good.add(HOME); const K = await c.keys(), have = new Set(K.map(q => q.url)); for (const q of K) { if (good.has(q.url)) continue; const f = decodeURIComponent(q.url.split('?v=')[0].slice(HOME.length)), h = map.files[f]?.[0]; if (h && !have.has(key(f, h))) continue; /* the new one is not here yet: the old one still serves without internet */ await c.delete(q) } }
 const key = (f, h) => new URL(f, HOME).href + '?v=' + h, name = u => decodeURIComponent(u.pathname.slice(new URL(HOME).pathname.length))
 self.addEventListener('install', e => { e.waitUntil((async () => { await refresh(); self.skipWaiting() })()) })
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()))
@@ -22,7 +22,7 @@ self.addEventListener('fetch', e => {
   const q = e.request, u = new URL(q.url); if (q.method !== 'GET' || !q.url.startsWith(HOME) || u.origin !== location.origin) return; const f = name(u)
   if (f === '' || f === 'index.html') { ready = refresh(); e.waitUntil(ready); return e.respondWith((async () => { const c = await caches.open(C); try { const r = await Promise.race([fetch(u.href, { cache: 'no-cache' }) /* the browser would keep the page of before for ten minutes */, new Promise((_, no) => setTimeout(() => no(1), 6000))]); if (r.ok) return r; throw 1 } catch { return await c.match(HOME) ?? Response.error() } })()) }
   if (f === 'files.json') return e.respondWith((async () => { await (ready ?? (ready = refresh())); return await (await caches.open(C)).match(LIST) ?? Response.error() })())
-  e.respondWith((async () => { if (!ready) ready = refresh(); await Promise.race([listed, new Promise(r => setTimeout(r, 2500))]); const M = next ?? map, h = M?.files[f]?.[0]; if (!h) return fetch(q); const c = await caches.open(C), k = key(f, h), range = q.headers.get('range'); let r = await c.match(k); if (!r) { try { r = await fetch(u.href, { cache: 'no-cache' }) } catch (e) { const o = map?.files[f]?.[0]; r = o && await c.match(key(f, o)); if (!r) throw e } if (!r.ok || r.status !== 200) return r; await put(c, k, r.clone()) } return range ? part(r, range) : r })())
+  e.respondWith((async () => { if (!ready) ready = refresh(); await Promise.race([listed, new Promise(r => setTimeout(r, 2500))]); const h = (next?.files[f] ?? map?.files[f])?.[0]; if (!h) return fetch(q); const c = await caches.open(C), k = key(f, h), range = q.headers.get('range'); let r = await c.match(k); if (!r) { try { r = await fetch(u.href, { cache: 'no-cache' }) } catch (e) { const o = map?.files[f]?.[0]; r = o && await c.match(key(f, o)) || await c.match((await c.keys()).find(q => q.url.startsWith(new URL(f, HOME).href + '?v=')) ?? '-'); if (!r) throw e } if (!r.ok || r.status !== 200) return r; await put(c, k, r.clone()) } return range ? part(r, range) : r })())
 })
 self.addEventListener('message', e => {
   const say = m => e.source?.postMessage(m), have = async () => { if (!map) await refresh(); if (!map) return null; const c = await caches.open(C), K = new Set((await c.keys()).map(q => q.url)); let a = 0, all = 0; const miss = []; for (const [f, [h, n]] of Object.entries(map.files)) { all += n; if (K.has(key(f, h))) a += n; else miss.push([f, h, n]) } return { a, all, miss, c } }
