@@ -1,0 +1,1 @@
+export{T as thumb}from"./main-Bt5C-YRY.js";

@@ -1,0 +1,1 @@
+export{n as desk}from"./main-Bt5C-YRY.js";
