@@ -1,0 +1,1 @@
+export{y as thumb}from"./main-C3FKuXh8.js";
