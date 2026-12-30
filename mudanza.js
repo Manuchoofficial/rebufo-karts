@@ -1,6 +1,6 @@
 // The old address of the game. It sends everybody to rebufokarts.com, and takes along what each player had on their device: packed, locked with a key made here, and left at the server for a moment. The key goes behind the # of the address, which is never sent to anybody.
 'use strict'
-const NEW = 'https://rebufokarts.com/', DOOR = 'https://rebufo-relay.manuchoofficial0829.workers.dev/mudanza', DONE = 'rebufo.mudado', $ = id => document.getElementById(id), es = !/^(en|fr|it|pt)/.test(navigator.language || 'es')
+const NEW = 'https://rebufokarts.com/', DOOR = 'https://api.rebufokarts.com/mudanza', DONE = 'rebufo.mudado', $ = id => document.getElementById(id), es = !/^(en|fr|it|pt)/.test(navigator.language || 'es')
 if (!es) { document.documentElement.lang = 'en'; $('t').textContent = 'We have moved to rebufokarts.com. Taking your progress along…'; $('again').textContent = 'Try again'; $('go').textContent = 'Go to rebufokarts.com' }
 const hash = location.hash, path = NEW + location.search, hex = b => Array.from(b, x => x.toString(16).padStart(2, '0')).join(''), b64 = b => { let s = ''; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(s) }
 const bytes = async v => v instanceof Blob ? { b: b64(new Uint8Array(await v.arrayBuffer())), t: v.type } : v instanceof ArrayBuffer ? { u: b64(new Uint8Array(v)) } : ArrayBuffer.isView(v) ? { u: b64(new Uint8Array(v.buffer, v.byteOffset, v.byteLength)) } : null
